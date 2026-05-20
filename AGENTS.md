@@ -12,8 +12,6 @@
 
 ## 구성 요소
 
-다음 네 가지를 결합해 동작한다. 순서는 **모델 → 도구 → 메모리 → 캐릭터(지침)** 이다.
-
 - **모델**: 호출 모델 자체. 작업 규모에 맞게 선택한다.
 - **도구**: 호출 가능한 Skill, `.mcp.json`에 등록된 MCP 서버, 외부 커넥터(예: GitHub/Slack/DB), SubAgent.
 - **메모리**: `memory/` 디렉터리의 구조(예: `memory/MEMORY.md`, `memory/USER.md`, `memory/domain/*.md`, `memory/log/*.md`)를 사용한다. 자동 import 대상은 지침에 정의된 것만, 나머지는 필요할 때 `Read`로 가져온다.
